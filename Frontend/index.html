@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Trust Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🤖 AI Trust Engine</h1>
+        <p>Ask a question, get an AI answer + confidence score!</p>
+
+        <div class="input-group">
+            <textarea id="question" placeholder="e.g., Is Pluto a planet?" rows="3"></textarea>
+            <button onclick="askAI()">Generate Answer & Trust Score</button>
+        </div>
+
+        <div id="response" class="response hidden">
+            <div class="answer-section">
+                <h3>AI Answer:</h3>
+                <p id="answer"></p>
+            </div>
+            <div class="trust-section">
+                <h3>Trust Score (Evaluated by Gemini AI):</h3>
+                <div class="confidence-bar">
+                    <div id="confidence-fill" class="fill"></div>
+                </div>
+                <p id="confidence-text"></p>
+                <p id="risk"></p>
+                <div class="scores-grid">
+                    <div class="score-item">
+                        <strong>Accuracy Score:</strong>
+                        <span id="accuracy-score">-</span>
+                    </div>
+                    <div class="score-item">
+                        <strong>Completeness Score:</strong>
+                        <span id="completeness-score">-</span>
+                    </div>
+                </div>
+                <p id="explanation"></p>
+                <div id="flags"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
